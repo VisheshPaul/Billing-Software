@@ -38,5 +38,6 @@ This project demonstrates practical implementation of:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/your-username/python-billing-system.git
+git clone https://github.com/VisheshPaul/Billing-Software.git
+"# Billing-Software" 
 "# Billing-Software" 
