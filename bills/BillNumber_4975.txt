@@ -1,0 +1,17 @@
+	WELCOME TO SUPER MARKET
+	Phone-No.739275410
+
+Bill no. : 4975
+Customer Name : df
+Phone No. : 3
+=======================================
+
+Product		  Qty		 Price
+
+=======================================
+Nutella		   3		  360
+---------------------------------------
+Total Snacks Tax : 18.0 Rs
+Total Bill Amount : 378.0 Rs
+---------------------------------------
+

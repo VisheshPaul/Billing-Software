@@ -1,0 +1,17 @@
+	WELCOME TO SUPER MARKET
+	Phone-No.739275410
+
+Bill no. : 9529
+Customer Name : hg
+Phone No. : mn
+=======================================
+
+Product		  Qty		 Price
+
+=======================================
+Atta		   3		  126
+---------------------------------------
+Total Grocery Tax : 1.26 Rs
+Total Bill Amount : 127.26 Rs
+---------------------------------------
+

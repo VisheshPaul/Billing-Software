@@ -1,0 +1,17 @@
+	WELCOME TO SUPER MARKET
+	Phone-No.739275410
+
+Bill no. : 5939
+Customer Name : 
+Phone No. : 
+=======================================
+
+Product		  Qty		 Price
+
+=======================================
+Atta		   5		  210
+---------------------------------------
+Total Grocery Tax : 2.1 Rs
+Total Bill Amount : 212.1 Rs
+---------------------------------------
+

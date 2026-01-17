@@ -1,0 +1,17 @@
+	WELCOME TO SUPER MARKET
+	Phone-No.739275410
+
+Bill no. : 0
+Customer Name : 0asc
+Phone No. : 0w234214
+=======================================
+
+Product		  Qty		 Price
+
+=======================================
+Nutella		   234		  28080
+---------------------------------------
+Total Snacks Tax : 1404.0 Rs
+Total Bill Amount : 29484.0 Rs
+---------------------------------------
+
